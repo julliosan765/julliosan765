@@ -1,16 +1,15 @@
-## Hi there 👋
+# Júllio San 👋
 
-<!--
-**julliosan765/julliosan765** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelancer de criação de sites e suporte remoto. Tecladista, técnico de manutenção de computadores e estudante de programação e cibersegurança.
 
-Here are some ideas to get you started:
+- 🌐 Sites profissionais e responsivos
+- 🛠️ Suporte remoto e manutenção de computadores
+- 📍 Joaquim Gomes, Alagoas — atendo todo o Brasil online
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Convite Muse 🤖
+
+Confira o Muse, um agente pessoal de IA. Resgate meu código nas Configurações dentro de 48 horas após entrar e ganharemos 1 bilhão de tokens do Muse.
+
+**Código: Z9Q1DX**
+
+[Entrar no Muse](https://muse.ai/join)
